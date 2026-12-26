@@ -3,6 +3,15 @@ title: "Media Sorter"
 excerpt: "Local-first photo and video organizer that sorts libraries by the people in them and finds any moment from a plain-language description."
 header:
   teaser: /assets/images/folder.png
+gallery:
+  - url: /assets/images/mediasorter-imgsearch.png
+    image_path: /assets/images/mediasorter-imgsearch.png
+    alt: "Image search results and others"
+    title: "Search by reference face"
+  - url: /assets/images/mediasorter-vidsearch.png
+    image_path: /assets/images/mediasorter-vidsearch.png
+    alt: "Video search results with clip times"
+    title: "Search by description"
 ---
  
 Media Sorter is a Python web application that organizes and searches photo and
@@ -30,6 +39,8 @@ through.
  
 - A React single-page app for sorting, browsing results, and searching, built from small reusable components and talking to the Flask API.
  
+{% include gallery caption="Media Sorter screenshots." %}
+
 #### Tech Stack
  
 Python, Flask, PyTorch, Hugging Face Transformers, DeepFace, OpenCV, scikit-learn, React, Vite
